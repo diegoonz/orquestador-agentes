@@ -1,0 +1,12 @@
+{
+  "id": "ejemplo-saludo",
+  "proyecto": "demo",
+  "de": "diego",
+  "para": "redactor",
+  "accion": "Escribe una sola línea en español que salude a quien visite este repositorio.",
+  "entradas": [],
+  "salida": "demo/saludo.md",
+  "criterios": ["Tiene una sola línea de texto", "Está en español"],
+  "revision": "auditor",
+  "aprobacion_humana": true
+}

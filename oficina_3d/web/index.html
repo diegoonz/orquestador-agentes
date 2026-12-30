@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Oficina Hermes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="icono.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+</head>
+<body>
+  <canvas id="escena"></canvas>
+
+  <header class="hud">
+    <div class="pildora">
+      <span class="pildora-texto">Puestos de trabajo</span>
+      <span class="pildora-num" id="num-puestos">0</span>
+    </div>
+    <h1 id="nombre-sala">Oficina</h1>
+  </header>
+
+  <nav class="botones">
+    <button id="btn-vista" title="Volver a la vista general (V)">Vista general</button>
+    <button id="btn-editar" class="principal" title="Mover, añadir o quitar muebles (E)">Editar sala</button>
+  </nav>
+
+  <aside class="panel" id="panel" hidden>
+    <button class="cerrar" id="panel-cerrar" title="Cerrar (Esc)">×</button>
+    <div id="panel-contenido"></div>
+  </aside>
+
+  <footer class="barra-edicion" id="barra-edicion" hidden>
+    <span class="etiqueta">Añadir</span>
+    <button data-nuevo="silla">Silla</button>
+    <button data-nuevo="mesa">Mesa</button>
+    <button data-nuevo="planta">Planta</button>
+    <button data-nuevo="lampara">Lámpara</button>
+    <button data-nuevo="estanteria">Estantería</button>
+    <button data-nuevo="pantalla">Pantalla</button>
+    <span class="separador"></span>
+    <span class="ayuda">Arrastra para mover · R gira · Supr borra</span>
+    <span class="separador"></span>
+    <button id="btn-descartar">Descartar</button>
+    <button id="btn-guardar" class="principal">Guardar sala</button>
+  </footer>
+
+  <div class="aviso" id="aviso" hidden></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

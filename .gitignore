@@ -1,0 +1,15 @@
+secretos/
+registro.jsonl
+lecciones.md
+*.lock
+*.log
+logs/
+lanzadas.json
+datos/
+trabajo/
+__pycache__/
+*.pyc
+orquestador/ordenes/*
+!orquestador/ordenes/ejemplo.json.txt
+orquestador/cuerpos/
+orquestador/pendiente_diego/
